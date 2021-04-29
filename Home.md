@@ -6,3 +6,5 @@ QtJSBSim is a Qt-based simulation hub for the JSBSim flight dynamics model.  The
 ![the qtjsbsim operation](http://www.daveshangar.org/qtjsbsim/QtJSBSim-001.jpeg)
 
 
+
+NOTE:  Until a reasonable way to build a joystick interface under Windows appears I've decided to limit this project to Linux-Only.  Plib is supposedly cross-platform, but I can't figure out how.  -- Dave Culp,  April 2021
